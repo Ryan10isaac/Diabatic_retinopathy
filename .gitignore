@@ -1,0 +1,23 @@
+# Model files
+*.keras
+
+# Large datasets and uploads
+dataset/
+prediction/
+Upload_Image/
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
